@@ -1,4 +1,3 @@
-# arithmetic mean/average
 
 _Interaction 1_
 
