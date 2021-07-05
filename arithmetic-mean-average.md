@@ -1,4 +1,4 @@
-# arithmetic mean/average
+### Interactions for arithmethic mean/average
 
 _Interaction 1_
 
