@@ -16,7 +16,7 @@ _Interaction 2_
 
 _Interaction 3_
 
-| **User**   | tell me the medain of the column {col} in the file {file}  |
+| **User**   | tell me the median of the column {col} in the file {file}  |
 |---|---|
 | **Mycroft**   | The median of the column {col} is {avg}.  |
 
