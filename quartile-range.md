@@ -25,4 +25,4 @@ _Interaction 4_
 
 | **User**   | tell me the quartile range of the column {col} from row {row1} to row {row2} in the file {file} |
 |---|---|
-| **Mycroft**   | The quartile range of the column {col} is {iqr}.  |
+| **Mycroft**   | The quartile range is {iqr}.  |
