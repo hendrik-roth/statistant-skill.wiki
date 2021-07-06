@@ -1,0 +1,19 @@
+read more about interactions here: <br>
+
+https://mycroft-ai.gitbook.io/docs/skill-development/user-interaction
+
+interactions of Statistant:
+- [arithmetic mean](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean)
+- [frequenies](https://github.com/hendrik-roth/statistant-skill/wiki/frequencies)
+- [hypothesis tests](https://github.com/hendrik-roth/statistant-skill/wiki/hypothesis-tests)
+- [linear regression](https://github.com/hendrik-roth/statistant-skill/wiki/linear-regression)
+- [logistic regression](https://github.com/hendrik-roth/statistant-skill/wiki/logistic-regression)
+- [median](https://github.com/hendrik-roth/statistant-skill/wiki/median)
+- [mode](https://github.com/hendrik-roth/statistant-skill/wiki/mode)
+- [percentage changes](https://github.com/hendrik-roth/statistant-skill/wiki/percentage-change)
+- [quantiles](https://github.com/hendrik-roth/statistant-skill/wiki/quantiles)
+- [quartiles](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
+- [quartile range](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
+- [range](https://github.com/hendrik-roth/statistant-skill/wiki/range)
+- [standard deviation](https://github.com/hendrik-roth/statistant-skill/wiki/standard-deviation)
+- [variance](https://github.com/hendrik-roth/statistant-skill/wiki/variance)
