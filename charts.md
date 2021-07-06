@@ -47,4 +47,11 @@ _Interaction 4_
 |  **Mycroft 4.4**   | The {element} was adjusted. Would you like to adjust something else? |
 |  **User 4.5**   | If No -> Mycroft 1.1; If Yes -> Mycroft 2.1 |
 
+### Error Handling
+
+* I`m sorry, which file should I use for the {charttype}?
+* I´m sorry, which column should I use for the x-axis and which column for the y-axis for the {charttype}?
+* I´m sorry, from which file should I use which column for the x-axis and which column for the y-axis?
+* I´m sorry, this adjustment is not possible. Would you like to adjust something else?
+
 
