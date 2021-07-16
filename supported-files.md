@@ -4,3 +4,5 @@ Here are all supported types of files (not final) listed: <br>
 - .csv
 - .pickle
 - .txt
+- .json
+- .h5
