@@ -23,4 +23,4 @@
 | Error | Dialog |
 |---|---|
 |FileNotFound| I'm sorry, I couldn't find the file. Make sure that the file is in the folder Statistant and ask me again.|
-|No such column (attr_1)| I'm sorry, I couldn't find the attribute{attr_1} in the file. Please tell me your hypothesis again.|
+|No such column | I'm sorry, I couldn't find an attribute in the file. Please tell me your hypothesis again.|
