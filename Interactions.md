@@ -5,7 +5,7 @@ https://mycroft-ai.gitbook.io/docs/skill-development/user-interaction
 interactions of Statistant:
 - [arithmetic mean](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean)
 - [charts](https://github.com/hendrik-roth/statistant-skill/wiki/charts)
-- [frequenies](https://github.com/hendrik-roth/statistant-skill/wiki/frequencies)
+- [frequencies](https://github.com/hendrik-roth/statistant-skill/wiki/frequencies)
 - [hypothesis tests](https://github.com/hendrik-roth/statistant-skill/wiki/hypothesis-tests)
 - [linear regression](https://github.com/hendrik-roth/statistant-skill/wiki/linear-regression)
 - [logistic regression](https://github.com/hendrik-roth/statistant-skill/wiki/logistic-regression)
