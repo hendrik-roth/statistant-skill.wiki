@@ -35,4 +35,4 @@ _Interaction 4_
 |---|---|
 |FileNotFound| I'm sorry, I couldn't find the file. Make sure that the file is in the folder Statistant and ask me again.|
 |No such column| I'm sorry, I couldn't find the column {col}. Please tell me the column name again.|
-|IndexError| I'm sorry, row {row1} to {row2} does not exist. Please ask me again for calculating the varince with valid rows|
+|IndexError| I'm sorry, row {row1} to {row2} does not exist. Please ask me again for calculating the variance with valid rows|
