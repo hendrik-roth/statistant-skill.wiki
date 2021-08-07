@@ -8,6 +8,7 @@ interactions of Statistant:
 - [cluster analysis](https://github.com/hendrik-roth/statistant-skill/wiki/cluster-analysis)
 - [frequencies](https://github.com/hendrik-roth/statistant-skill/wiki/frequencies)
 - [gini coefficient](https://github.com/hendrik-roth/statistant-skill/wiki/gini-coefficient)
+- [herfindahl-index](https://github.com/hendrik-roth/statistant-skill/wiki/herfindahl-index)
 - [hypothesis tests](https://github.com/hendrik-roth/statistant-skill/wiki/hypothesis-tests)
 - [linear regression](https://github.com/hendrik-roth/statistant-skill/wiki/linear-regression)
 - [logistic regression](https://github.com/hendrik-roth/statistant-skill/wiki/logistic-regression)
