@@ -12,6 +12,7 @@ interactions of Statistant:
 - [median](https://github.com/hendrik-roth/statistant-skill/wiki/median)
 - [mode](https://github.com/hendrik-roth/statistant-skill/wiki/mode)
 - [percentage changes](https://github.com/hendrik-roth/statistant-skill/wiki/percentage-change)
+- [pie charts](https://github.com/hendrik-roth/statistant-skill/wiki/pie-chart)
 - [quantiles](https://github.com/hendrik-roth/statistant-skill/wiki/quantiles)
 - [quartiles](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
 - [quartile range](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
