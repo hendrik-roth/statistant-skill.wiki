@@ -18,7 +18,7 @@ _Interaction 2_
 |  **Mycroft 2.1**   | Alright, what would you like to adjust? |
 |  **User 2.2**   | The Titel / The Axis-labels / The colour / The scale interval  |
 |  **Mycroft 2.2**   | Okay, {what should the title be / how should I name the x-axis AND how should I name the y-axis / which colour should the  {charttype} have / In which interval should the x-axis be scaled UND In which interval should the y-axis be scaled}? |
-|  **User 2.3**   | {{title } ODER der the title should be {title} / {x_ax_label} and {y_ax_label} / {colour} / the x-axis should go from {x_ax_x_val} to {x_ax_y_val} and the y-axis should go from {y_ax_x_val} to {y_ax_y_val}} |
+|  **User 2.3**   | {{title } ODER the title should be {title} / {x_ax_label} and {y_ax_label} / {colour} / the x-axis should go from {x_ax_x_val} to {x_ax_y_val} and the y-axis should go from {y_ax_x_val} to {y_ax_y_val}} |
 |  **Mycroft 2.3**   | The {element} was adjusted. Would you like to adjust something else? |
 |  **User 2.4**   | If No -> Mycroft 1.1; If Yes -> Mycroft 2.1 |
 
@@ -43,7 +43,7 @@ _Interaction 4_
 |  **Mycroft 4.2**   | Alright, what would you like to adjust? |
 |  **User 4.3**   | The Titel / The Axis-labels / The colour / The scale interval  |
 |  **Mycroft 4.3**   | Okay, {what should the title be / how should I name the x-axis AND how should I name the y-axis / which colour should the  {charttype} have / In which interval should the x-axis be scaled UND In which interval should the y-axis be scaled}? |
-|  **User 4.4**   | {{title } ODER der the title should be {title} / {x_ax_label} and {y_ax_label} / {colour} / the x-axis should go from {x_ax_x_val} to {x_ax_y_val} and the y-axis should go from {y_ax_x_val} to {y_ax_y_val}} |
+|  **User 4.4**   | {{title } ODER the title should be {title} / {x_ax_label} and {y_ax_label} / {colour} / the x-axis should go from {x_ax_x_val} to {x_ax_y_val} and the y-axis should go from {y_ax_x_val} to {y_ax_y_val}} |
 |  **Mycroft 4.4**   | The {element} was adjusted. Would you like to adjust something else? |
 |  **User 4.5**   | If No -> Mycroft 1.1; If Yes -> Mycroft 2.1 |
 
