@@ -4,7 +4,8 @@ Here are all recent working features listed. If you'd like to know how to use th
 
 
 > Update 09.08.2021
-- [Interaction 1 and 3](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of arithmetic mean
+> - [Interaction 1 and 3](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of arithmetic mean
+
 
 > Update 10.08.2021
-- [Interaction 2 and 4](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of arithmetic mean
+> - [Interaction 2 and 4](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of arithmetic mean
