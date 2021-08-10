@@ -1,4 +1,4 @@
-Welcome to the statistant-skill wiki!
+Welcome to the Statistant wiki!
 
 Here you'll find some information like interactions, valid file types, etc. of this skill.<br>
 
