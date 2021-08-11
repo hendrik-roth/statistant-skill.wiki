@@ -27,13 +27,13 @@ _Interaction 4_
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
-_Interaction 4_
+_Interaction 5_
 
 | **User**   | tell me the average of row {row1} and row {row2} of {col} in {file}? |
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
-_Interaction 4_
+_Interaction 6_
 
 | **User**   | tell me the average of row {row1} and row {row2} of {col} in {file}? |
 |---|---|
