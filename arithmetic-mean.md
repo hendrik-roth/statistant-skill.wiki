@@ -9,7 +9,7 @@ _Interaction 1_
 
 _Interaction 2_
 
-| **User**   | What is the average of row {row1} until row {row2} of {col} in {file}?  |
+| **User**   | What is the average of row {row1} until {row2} of {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
@@ -23,7 +23,7 @@ _Interaction 3_
 
 _Interaction 4_
 
-| **User**   | tell me the average of row {row1} until row {row2} of {col} in {file}? |
+| **User**   | tell me the average of row {row1} until {row2} of {col} in {file}? |
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
