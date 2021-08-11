@@ -9,3 +9,6 @@ Here are all recent working features listed. If you'd like to know how to use th
 
 > Update 10.08.2021
 > - [Interaction 2 and 4](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of **arithmetic mean**
+
+> Update 11.08.2021
+> - [Interaction 5 and 6](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of **arithmetic mean**
