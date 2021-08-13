@@ -5,5 +5,5 @@
   - [How to use Statistant](https://github.com/hendrik-roth/statistant-skill/wiki/how-to-use-statistant)
   - [Recent features](https://github.com/hendrik-roth/statistant-skill/wiki/recent-features)
   - [Installation guide](https://github.com/hendrik-roth/statistant-skill/wiki/installation-guide)
-  - [Mockups](https://github.com/hendrik-roth/statistant-skill/wiki/mockups)
+  - [Mockups and Adjustments](https://github.com/hendrik-roth/statistant-skill/wiki/mockups)
 
