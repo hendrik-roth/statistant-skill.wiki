@@ -4,6 +4,7 @@
   - [Supported files](https://github.com/hendrik-roth/statistant-skill/wiki/supported-files)
   - [How to use Statistant](https://github.com/hendrik-roth/statistant-skill/wiki/how-to-use-statistant)
   - [Recent features](https://github.com/hendrik-roth/statistant-skill/wiki/recent-features)
-  - [Installation guide](https://github.com/hendrik-roth/statistant-skill/wiki/installation-guide)
   - [Mockups and Adjustments](https://github.com/hendrik-roth/statistant-skill/wiki/mockups)
+  - [Installation guide](https://github.com/hendrik-roth/statistant-skill/wiki/installation-guide)
+
 
