@@ -1,0 +1,1 @@
+<img src="/home/jannikwieland/Downloads/mockup_lorenz.jpg" title="Mockup - lorenz curve" />
