@@ -6,5 +6,5 @@ Here you'll find some information like interactions, valid file types, etc. of t
 - [Supported files](https://github.com/hendrik-roth/statistant-skill/wiki/supported-files)
 - [How to use Statistant](https://github.com/hendrik-roth/statistant-skill/wiki/how-to-use-statistant)
 - [Recent features](https://github.com/hendrik-roth/statistant-skill/wiki/recent-features)
-- [Mockups](https://github.com/hendrik-roth/statistant-skill/wiki/mockups)
+- [Mockups and Adjustments](https://github.com/hendrik-roth/statistant-skill/wiki/mockups)
 - [Installation guide](https://github.com/hendrik-roth/statistant-skill/wiki/installation-guide)
