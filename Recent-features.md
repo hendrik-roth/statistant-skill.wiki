@@ -12,3 +12,6 @@ Here are all recent working features listed. If you'd like to know how to use th
 
 > Update 11.08.2021
 > - [Interaction 5 and 6](https://github.com/hendrik-roth/statistant-skill/wiki/arithmetic-mean) of **arithmetic mean**
+
+> Update 15.08.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/median) of **median**
