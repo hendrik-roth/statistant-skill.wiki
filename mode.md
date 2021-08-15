@@ -2,9 +2,9 @@
 
 _Interaction 1_
 
-| **User**   | What is the mode of the column {col} in the file {file}?  |
+| **User**   | What is the mode of {col} in {file}?  |
 |---|---|
-| **Mycroft**   | The mode of the column {col} is {mode}.  |
+| **Mycroft**   | The mode is {mode}.  |
 
 
 _Interaction 2_
