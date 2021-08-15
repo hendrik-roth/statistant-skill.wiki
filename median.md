@@ -2,28 +2,28 @@
 
 _Interaction 1_
 
-| **User**   | What is the median of the column {col} in the file {file}?  |
+| **User**   | What is the median of {col} in {file}?  |
 |---|---|
-| **Mycroft**   | The median of the column {col} is {median}.  |
+| **Mycroft**   | The median is {median}.  |
 
 
 _Interaction 2_
 
-| **User**   | What is the median of the column {col} from row {row1} to row {row2} in the file {file}?  |
+| **User**   | What is the median of row {row1} until {row2} of {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The medain is {median}.  |
 
 
 _Interaction 3_
 
-| **User**   | tell me the median of the column {col} in the file {file}  |
+| **User**   | tell me the median of{col} in {file}  |
 |---|---|
-| **Mycroft**   | The median of the column {col} is {median}.  |
+| **Mycroft**   | The median is {median}.  |
 
 
 _Interaction 4_
 
-| **User**   | tell me the median of the column {col} from row {row1} to row {row2} in the file {file} |
+| **User**   | tell me the median of row {row1} until {row2} of {col} in {file}? |
 |---|---|
 | **Mycroft**   | The median is {median}.  |
 
