@@ -18,7 +18,7 @@ interactions of Statistant:
 - [percentage changes](https://github.com/hendrik-roth/statistant-skill/wiki/percentage-change)
 - [pie charts](https://github.com/hendrik-roth/statistant-skill/wiki/pie-chart)
 - [quantiles](https://github.com/hendrik-roth/statistant-skill/wiki/quantiles)
-- [quartiles](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
+- [quartiles](https://github.com/hendrik-roth/statistant-skill/wiki/quartiles)
 - [quartile range](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range)
 - [range](https://github.com/hendrik-roth/statistant-skill/wiki/range)
 - [standard deviation](https://github.com/hendrik-roth/statistant-skill/wiki/standard-deviation)
