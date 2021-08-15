@@ -9,21 +9,21 @@ _Interaction 1_
 
 _Interaction 2_
 
-| **User**   | What is the mode of the column {col} from row {row1} to row {row2} in the file {file}?  |
+| **User**   | What is the mode of row {row1} until {row2} of {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The mode is {mode}.  |
 
 
 _Interaction 3_
 
-| **User**   | tell me the mode of the column {col} in the file {file}  |
+| **User**   | tell me the mode of {col} in the file {file}  |
 |---|---|
-| **Mycroft**   | The mode of the column {col} is {mode}.  |
+| **Mycroft**   | The mode is {mode}.  |
 
 
 _Interaction 4_
 
-| **User**   | tell me the mode of the column {col} from row {row1} to row {row2} in the file {file} |
+| **User**   | tell me the mode of row {row1} until {row2} of {col} in {file} |
 |---|---|
 | **Mycroft**   | The mode is {mode}.  |
 
