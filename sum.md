@@ -2,7 +2,7 @@
 > originally not planned feature
 _Interaction 1_
 
-| **User**   | What is the sum of {col} in file {file}?  |
+| **User**   | What is the sum of {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The sum is {sum}.  |
 
@@ -16,7 +16,7 @@ _Interaction 2_
 
 _Interaction 3_
 
-| **User**   | tell me the sum of the column {col} in the file {file}  |
+| **User**   | tell me the sum of the column {col} in  {file}  |
 |---|---|
 | **Mycroft**   | The sum is {sum}.  |
 
