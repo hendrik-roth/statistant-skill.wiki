@@ -2,7 +2,7 @@
 
 _Interaction 1_
 
-| **User**   | What is the average of the column {col} in the file {file}?  |
+| **User**   | What is the average of the column {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
@@ -16,7 +16,7 @@ _Interaction 2_
 
 _Interaction 3_
 
-| **User**   | tell me the average of the column {col} in the file {file}  |
+| **User**   | tell me the average of the column {col} in {file}  |
 |---|---|
 | **Mycroft**   | The average is {avg}.  |
 
