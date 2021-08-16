@@ -1,5 +1,6 @@
 ### Interactions for minimum
-
+> originally not planned feature
+ 
 > **NOTE:** Due to a collision with another skill, we had to name the minimum in the interactions "smallest value"
 
 _Interaction 1_
