@@ -9,7 +9,7 @@ _Interaction 1_
 
 _Interaction 2_
 
-| **User**   | What is the {ercentile} qunatile of row {row1} until {row2} of {col} in {file}?  |
+| **User**   | What is the {percentile} quantile of row {row1} until {row2} of {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The {percentile} quantile is {quantile}.  |
 
