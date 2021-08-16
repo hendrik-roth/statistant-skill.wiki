@@ -5,7 +5,7 @@
 
 _Interaction 1_
 
-| **User**   | What is the top value of the column {col} in the file {file}?  |
+| **User**   | What is the top value of the column {col} in {file}?  |
 |---|---|
 | **Mycroft**   | The top value is {max}.  |
 
@@ -19,7 +19,7 @@ _Interaction 2_
 
 _Interaction 3_
 
-| **User**   | tell me the top value of the column {col} in the file {file}  |
+| **User**   | tell me the top value of the column {col} in {file}  |
 |---|---|
 | **Mycroft**   | The top value is {max}.  |
 
