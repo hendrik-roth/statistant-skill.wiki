@@ -1,8 +1,8 @@
 ### Interactions for sum
-
+> originally not planned feature
 _Interaction 1_
 
-| **User**   | What is the sum of the column {col} in the file {file}?  |
+| **User**   | What is the sum of {col} in file {file}?  |
 |---|---|
 | **Mycroft**   | The sum is {sum}.  |
 
