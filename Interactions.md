@@ -13,7 +13,7 @@ interactions of Statistant:
 - [linear regression](https://github.com/hendrik-roth/statistant-skill/wiki/linear-regression)
 - [logistic regression](https://github.com/hendrik-roth/statistant-skill/wiki/logistic-regression)
 - [lorenz curve](https://github.com/hendrik-roth/statistant-skill/wiki/lorenz-curve)
-- [maxmium](https://github.com/hendrik-roth/statistant-skill/wiki/maxmum)
+- [maxmium](https://github.com/hendrik-roth/statistant-skill/wiki/maximum)
 - [median](https://github.com/hendrik-roth/statistant-skill/wiki/median)
 - [minimum](https://github.com/hendrik-roth/statistant-skill/wiki/minimum)
 - [mode](https://github.com/hendrik-roth/statistant-skill/wiki/mode)
