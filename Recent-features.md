@@ -1,6 +1,6 @@
 # Recent features
 
-Here are all recent working features listed. If you'd like to know how to use them, read "[how to use Statistant](https://github.com/hendrik-roth/statistant-skill/wiki/How-to-use-Statistant)"
+Here are all recent working interactions listed. If you'd like to know how to use them, read "[how to use Statistant](https://github.com/hendrik-roth/statistant-skill/wiki/How-to-use-Statistant)"
 
 
 > Update 09.08.2021
