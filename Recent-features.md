@@ -18,3 +18,13 @@ Here are all recent working interactions listed. If you'd like to know how to us
 
 > Update 17.08.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/cluster-analysis) of **cluster analysis**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/maximum) of **maximum**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/median) of **median**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/minimum) of **minimum**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/mode) of **mode**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/quantiles) of **quantiles**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/quartile-range) of **quartile range**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/range) of **range**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/standard-deviation) of **standard deviation**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/sum) of **sum**
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/variance) of **variance**
