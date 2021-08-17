@@ -2,7 +2,7 @@
 
 
 _Interaction 1_
-|  **User 1.0**   | Draw / make / create a cluster analysis with column {col_x} as the x-axis and column {col_y} as the y-axis of the file {file} with {num_clusters} clusters. |
+|  **User 1.0**   | (Draw | make | create) a cluster analysis with {colname_x} for the x-axis and {colname_y} for the y-axis of the file {file} with {num_clusters} clusters. |
 |---|---|
 |  **Mycroft 1.0**   | Ok, I will create a cluster analysis. Would you like to do some adjustments on the chart of the cluster analysis? |
 |  **User 1.1**   | No. |
