@@ -26,8 +26,7 @@ _Interaction 3_
 |---|---|
 |  **Mycroft 3.0**   | Ok, I will create a cluster analysis. Would you like to do some adjustments on the chart of the cluster analysis? |
 |  **User 3.1**   | What can I adjust? |
-|  **Mycroft 3.1**   | Glad you ask. You can adjust the title, the axis labels, or the number of clusters for the
-visualization. Would you like to adjust something? |
+|  **Mycroft 3.1**   | Glad you ask. You can adjust the title, the axis labels, or the number of clusters for the visualization. Would you like to adjust something? |
 |  **User 3.2**   | No. |
 |  **Mycroft 3.2**   | Alright, here is your cluster analysis with column {col_x} as the x-axis and column {col_y} as the y-axis of the file {file} with {num_clusters} clusters. |
 
@@ -37,8 +36,7 @@ _Interaction 4_
 |---|---|
 |  **Mycroft 4.0**   | Ok, I will create a cluster analysis. Would you like to do some adjustments on the chart of the cluster analysis? |
 |  **User 4.1**   | What can I adjust? |
-|  **Mycroft 4.1**   | Glad you ask. You can adjust the title, the axis labels, or the number of clusters for the
-visualization. Would you like to adjust something?  |
+|  **Mycroft 4.1**   | Glad you ask. You can adjust the title, the axis labels, or the number of clusters for the visualization. Would you like to adjust something?  |
 |  **User 4.2**   | Yes. |
 |  **Mycroft 4.2**   | Alright, what would you like to adjust? |
 |  **User 4.3**   | The Titel / The Axis-labels / The number of clusters |
