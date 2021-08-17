@@ -15,3 +15,6 @@ Here are all recent working interactions listed. If you'd like to know how to us
 
 > Update 15.08.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/median) of **median**
+
+> Update 17.08.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/cluster-analysis) of **Cluster analysis**
