@@ -1,6 +1,6 @@
 ### Interactions of frequencies (absolute/relative)
 
-| **User**  | (what|which) {freq_kind} frequency has the value {val} of {col} in {file}?  |
+| **User**  | (what/which) {freq_kind} frequency has the value {val} of {col} in {file}?  |
 |---|---|
 | **Mycroft**  | The {freq_kind} frequency is {frequency}  |
 
