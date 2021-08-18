@@ -31,3 +31,4 @@ Here are all recent working interactions listed. If you'd like to know how to us
 > Update 18.08.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/frequencies) of **frequencies**
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/quartiles) of **quartiles**
+> - [Interaction 1 and 3](https://github.com/hendrik-roth/statistant-skill/wiki/charts) of **charts**
