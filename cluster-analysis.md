@@ -17,7 +17,7 @@ _Interaction 2_
 |  **User 2.2**   | The Titel / The Axis-labels / The number of clusters |
 |  **Mycroft 2.2**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis AND how should I name the y-axis / how many clusters should I use for the visualization}? |
 |  **User 2.3**   | {title } / {x_ax_label} AND {y_ax_label} / {num_clusters} |
-|  **Mycroft 2.3**   | Would you like to do some more adjustments on the cluster analysis? |
+|  **Mycroft 2.3**   | (Okay / Fine / Alright / Sure), would you like to do some more adjustments on the cluster analysis? |
 |  **User 2.4**   | If No -> Mycroft 1.1; If Yes -> Mycroft 2.1 |
 
 
@@ -42,7 +42,7 @@ _Interaction 4_
 |  **User 4.3**   | The Titel / The Axis-labels / The number of clusters |
 |  **Mycroft 4.3**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis AND how should I name the y-axis / how many clusters should I use for the visualization}? |
 |  **User 4.4**   | {title } / {x_ax_label} AND {y_ax_label} / {num_clusters} |
-|  **Mycroft 4.4**   | Would you like to do some more adjustments on the cluster analysis?  |
+|  **Mycroft 4.4**   | (Okay / Fine / Alright / Sure), would you like to do some more adjustments on the cluster analysis?  |
 |  **User 4.5**   | If No -> Mycroft 1.1; If Yes -> Mycroft 2.1 |
 
 ### Error Handling
