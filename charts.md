@@ -49,9 +49,12 @@ _Interaction 4_
 
 ### Error Handling
 
-* I`m sorry, which file should I use for the {charttype}?
-* I´m sorry, which column should I use for the x-axis and which column for the y-axis for the {charttype}?
-* I´m sorry, from which file should I use which column for the x-axis and which column for the y-axis?
-* I´m sorry, this adjustment is not possible. Would you like to adjust something else?
+* I'm sorry, I couldn't find the file {filename}. Make sure that the file is in the folder Statistant with a unique name and ask me again.
+* I'm sorry, I couldn't identify the file {filename} because it has no unique name. Make sure that the file has a unique name and ask me again.
+* I'm sorry, column {colname} does not exist. Please ask me again for calculating the {func} with a valid column.
+* I'm sorry, {chart_type} is not a valid charttype.
+* I´m Sorry, this color is not available
+* Sorry, I could not understand that.
+* Sorry, that adjustment is not available. You can rather adjust the title, the axis labels, the colour or the scale of the axis.
 
 
