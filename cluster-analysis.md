@@ -2,14 +2,14 @@
 
 
 _Interaction 1_
-|  **User 1.0**   | (Draw / Make / Create) a cluster analysis with {colname_x} as x and {colname_y} as y of (the file) {file} with {num_clusters} clusters |
+|  **User 1.0**   | (Draw / Make / Create) a cluster analysis with (column) {colname_x} as x and (column) {colname_y} as y of (the file) {file} with {num_clusters} clusters |
 |---|---|
 |  **Mycroft 1.0**   | Would you like to do some adjustments on the the cluster analysis? |
 |  **User 1.1**   | No. |
 |  **Mycroft 1.1**   | Alright, here is your cluster analysis with column {col_x} as the x-axis and column {col_y} as the y-axis of the file {file} with {num_clusters} clusters. |
 
 _Interaction 2_
-|  **User 2.0**   | (Draw / Make / Create) a cluster analysis with {colname_x} as x and {colname_y} as y of (the file) {file} with {num_clusters} clusters |
+|  **User 2.0**   | (Draw / Make / Create) a cluster analysis with (column) {colname_x} as x and (column) {colname_y} as y of (the file) {file} with {num_clusters} clusters |
 |---|---|
 |  **Mycroft 2.0**   | Would you like to do some adjustments on the cluster analysis? |
 |  **User 2.1**   | Yes. |
@@ -22,7 +22,7 @@ _Interaction 2_
 
 
 _Interaction 3_
-|  **User 3.0**   | (Draw / Make / Create) a cluster analysis with {colname_x} as x and {colname_y} as y of (the file) {file} with {num_clusters} clusters |
+|  **User 3.0**   | (Draw / Make / Create) a cluster analysis with (column) {colname_x} as x and (column) {colname_y} as y of (the file) {file} with {num_clusters} clusters |
 |---|---|
 |  **Mycroft 3.0**   | Would you like to do some adjustments on the chart of the cluster analysis? |
 |  **User 3.1**   | What can I adjust? |
@@ -32,7 +32,7 @@ _Interaction 3_
 
 
 _Interaction 4_
-|  **User 4.0**   | (Draw / Make / Create) a cluster analysis with {colname_x} as x and {colname_y} as y of (the file) {file} with {num_clusters} clusters |
+|  **User 4.0**   | (Draw / Make / Create) a cluster analysis with (column) {colname_x} as x and (column) {colname_y} as y of (the file) {file} with {num_clusters} clusters |
 |---|---|
 |  **Mycroft 4.0**   | Would you like to do some adjustments on the cluster analysis? |
 |  **User 4.1**   | What can I adjust? |
