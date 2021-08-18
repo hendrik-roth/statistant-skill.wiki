@@ -1,6 +1,6 @@
 ### Interactions of frequencies (absolute/relative)
 
-| **User**  | What is the {freq_kind} frequency of the row {row} of column {col} of the file {file}?  |
+| **User**  | (what|which) {freq_kind} frequency has the value {val} of {col} in {file}?  |
 |---|---|
 | **Mycroft**  | The {freq_kind} frequency is {frequency}  |
 
