@@ -26,9 +26,9 @@ _Interaction 2_
 |  **Mycroft 2.2**   | (Okay / Fine / Alright / Sure), Would you like to do some adjustments on the {charttype}? |
 |  **User 2.3**   | Yes. |
 |  **Mycroft 2.3**   | Alright, what would you like to adjust? |
-|  **User 2.4**   | The Titel / The Axis labels / The color / the scale of the axis  |
-|  **Mycroft 2.4**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis AND how should I name the y-axis / which colour should the  {charttype} have / In which interval should the x-axis be scaled UND In which interval should the y-axis be scaled}? |
-|  **User 2.5**   | {title } / {x_ax_label} AND {y_ax_label} / {color} / x should go from {x_ax_x_val} to {x_ax_y_val} AND y should go from {y_ax_x_val} to {y_ax_y_val} |
+|  **User 2.4**   | The Titel / The Axis labels / The color / the scale of x / the scale of y  |
+|  **Mycroft 2.4**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis; how should I name the y-axis / which color should the  {charttype} have / what should the lower value of the x/y-axis be; what should the upper value of the x/y-axis be}? |
+|  **User 2.5**   | {title } / {x_ax_label}; {y_ax_label} / {color} / {lower_value}; {upper_value} |
 |  **Mycroft 2.5**   | (Okay / Fine / Alright / Sure), would you like to do some more adjustments on the {charttype}? |
 |  **User 2.6**   | If No -> Mycroft 1.3; If Yes -> Mycroft 2.3 |
 
@@ -60,8 +60,8 @@ _Interaction 4_
 |  **User 4.4**   | Yes. |
 |  **Mycroft 4.4**   | (Okay / Fine / Alright / Sure), what would you like to adjust? |
 |  **User 4.5**   | The Titel / The Axis labels / The color / the scale of the axis  |
-|  **Mycroft 4.5**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis AND how should I name the y-axis / which colour should the  {charttype} have / In which interval should the x-axis be scaled UND In which interval should the y-axis be scaled}? |
-|  **User 4.6**   | {title } / {x_ax_label} AND {y_ax_label} / {color} / x should go from {x_ax_x_val} to {x_ax_y_val} AND y should go from {y_ax_x_val} to {y_ax_y_val} |
+|  **Mycroft 4.5**   | (Okay / Fine / Alright / Sure), {what should the title be / how should I name the x-axis; how should I name the y-axis / which color should the  {charttype} have / what should the lower value of the x/y-axis be; what should the upper value of the x/y-axis be}? |
+|  **User 4.6**   | {title } / {x_ax_label}; {y_ax_label} / {color} / {lower_value}; {upper_value} |
 |  **Mycroft 4.6**   | (Okay / Fine / Alright / Sure), would you like to do some more adjustments on the {charttype}? |
 |  **User 4.7**   | If No -> Mycroft 1.3; If Yes -> Mycroft 2.3 |
 
