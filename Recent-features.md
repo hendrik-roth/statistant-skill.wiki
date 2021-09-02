@@ -39,3 +39,6 @@ Here are all recent working interactions listed. If you'd like to know how to us
 > Update 27.08.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/linear-regression) of **linear regression**
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/logistic-regression) of **logistic regression**
+
+> Update 02.09.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/pie-charts) of **pie charts**
