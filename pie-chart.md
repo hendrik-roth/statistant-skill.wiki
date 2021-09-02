@@ -5,7 +5,7 @@ _Interaction 1_
 |---|---|
 |  **Mycroft 1.0**   | Ok, I will create a pie chart. Would you like to give the pie chart a title? |
 |  **User 1.1**   | No. |
-|  **Mycroft 1.1**   | Fine, here is your pie chart with the values of column {col_x} of the file {file}. |
+|  **Mycroft 1.1**   | (Okay / Fine / Alright / Sure), here is your pie chart with the values of {colname} of the file {file} |
 
 
 _Interaction 2_
@@ -15,7 +15,7 @@ _Interaction 2_
 |  **User 2.1**   | Yes. |
 |  **Mycroft 2.1**   | Alright, what should the title be? |
 |  **User 2.2**   | {title} |
-|  **Mycroft 2.2**   | Fine, here is your pie chart with the values of column {col_x} of the file {file}. |
+|  **Mycroft 2.2**   | (Okay / Fine / Alright / Sure), here is your pie chart with the values of {colname} of the file {file} |
 
 ### Error Handling
 
