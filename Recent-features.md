@@ -42,3 +42,6 @@ Here are all recent working interactions listed. If you'd like to know how to us
 
 > Update 02.09.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/pie-chart) of **pie chart**
+
+> Update 03.09.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/percentage_changes) of **percentage changes**
