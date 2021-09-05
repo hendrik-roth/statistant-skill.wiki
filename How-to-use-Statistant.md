@@ -7,6 +7,8 @@
 Statistant is based on reading your files - that's why it's necessary to put your files in the subfolder "source_files" of the folder "statistant" because otherwise Mycroft isn't able to read your files. <br>
 The folder "statistant" is in your home directory and will be automatically generated as well as the subfolders. If you have no folder after starting Mycroft for the first time, please create the folder by your own (Statistant will find the files in there, it's just important that it's named "source_files" and it's in the folder "statistant" in your home directory).
 
+The reports or chart files are generated in the subfolder "results" of the folder "statistant". The subfolder "results" will be generated automatically too.
+
 ## Asking Mycroft for statistics
 After you have put your file in the source_files folder, you can ask Mycroft available statistical calculations. If you'd like to know what you will be able to ask, read the [interactions with Mycroft](https://github.com/hendrik-roth/statistant-skill/wiki/interactions) in the wiki.<br>
 If you'd like to know which functions are recent available, read the wiki page for [recent features](https://github.com/hendrik-roth/statistant-skill/wiki/recent-features)
