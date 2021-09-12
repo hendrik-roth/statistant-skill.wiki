@@ -48,3 +48,12 @@ Here are all recent working interactions listed. If you'd like to know how to us
 
 > Update 05.09.2021
 > - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/hypothesis-tests) of **hypothesis tests**
+
+> Update 10.09.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/gini-coefficient) of **gini coefficient**
+
+> Update 10.09.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/herfindahl-index) of **herfindahl index**
+
+> Update 12.09.2021
+> - [All Interactions](https://github.com/hendrik-roth/statistant-skill/wiki/lorenz-curve) of **lorenz curve**
