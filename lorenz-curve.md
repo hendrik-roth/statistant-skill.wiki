@@ -19,6 +19,7 @@ _Interaction 2_
 
 ### Error Handling
 
-* I`m sorry, which file should I use for the Lorenz curve?
-* I´m sorry, which column of the file {file} should I use for the Lorenz curve?
-* I´m sorry, from which file should I use which column for the Lorenz curve?
+* I'm sorry, I couldn't find the file {filename}. Make sure that the file is in the folder Statistant with a unique name and ask me again.
+* I'm sorry, I couldn't identify the file {filename} because it has no unique name. Make sure that the file has a unique name and ask me again.
+* I'm sorry, column {colname} does not exist. Please ask me again for calculating the lorenz curve with a valid column.
+* Sorry, I could not understand that.
