@@ -1,6 +1,6 @@
 # How to use Statistant
 
-> **_NOTE:_**  you need a functional version of Mycroft (https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/get-mycroft)
+> **_NOTE:_**  you need a functional version of Mycroft (https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/get-mycroft) and have installed Statistant
 <br>
 
 ## Folder for files
