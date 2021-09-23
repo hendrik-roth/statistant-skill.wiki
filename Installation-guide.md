@@ -11,7 +11,7 @@ Do the following steps for installing Statistant:
 ## Update
 
 
-If you have already installed the Statistant skill, then just update the skill with
+If you have already installed the Statistant skill and auto-update is disabled, then just update the skill with
 
 1. **cd mycroft-core/bin**
 2. **./mycroft-msm update https://github.com/hendrik-roth/statistant-skill**
