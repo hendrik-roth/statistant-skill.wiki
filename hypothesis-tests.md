@@ -1,4 +1,4 @@
-|**User**   | May I give you a hypothesis?  |
+|**User**   | (May/Can) I give you a hypothesis?  |
 |---|---|
 |**Mycroft**   | Of course. What is your hypothesis?  |
 |**User**   | {hypothesis}  |
