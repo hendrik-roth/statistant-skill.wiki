@@ -4,6 +4,10 @@
 |---|---|
 | **Mycroft**  | The {freq_kind} frequency is {frequency}  |
 
+| **User**  | (what/which) {freq_kind} frequency has the value {val} (row {lower} until (row |){upper} of (the column |){colname} of {col} in {file}?  |
+|---|---|
+| **Mycroft**  | The {freq_kind} frequency is {frequency}  |
+
 <br>
 valid {freq_kind}: absolute or relative
 
