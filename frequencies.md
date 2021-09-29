@@ -9,7 +9,7 @@
 | **Mycroft**  | The {freq_kind} frequency is {frequency}  |
 
 <br>
-valid {freq_kind}: absolute or relative
+valid {freq_kind}: absolute/relative
 
 <br>
 <br>
