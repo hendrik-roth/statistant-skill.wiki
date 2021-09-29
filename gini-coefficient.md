@@ -2,7 +2,7 @@
 
 
 _Interaction 1_
-|  **User 1.0**   | What is / calculate the gini coefficient of the column {col} of the file {file}. |
+|  **User 1.0**   | (What is / tell me) the gini coefficient of the column {col} of the file {file}. |
 |---|---|
 |  **Mycroft 1.0**   | The gini coefficient for the column {col} of the file {file} is {gini}. |
 
