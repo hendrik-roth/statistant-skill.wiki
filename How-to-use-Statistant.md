@@ -10,7 +10,7 @@ The folder "statistant" is in your home directory and will be automatically gene
 The reports or chart files are generated in the subfolder "results" of the folder "statistant". The subfolder "results" will be generated automatically too. If not, create the folder "results" as subfolder of "statistant".
 
 ## Asking Mycroft for statistics
-After you have put your file in the "source_files folder", you can ask Mycroft available statistical calculations. It is important that the file has it's column name in the first row, otherwise you'll get not the output you want. If you'd like to know what you will be able to ask, read the [interactions with Mycroft](https://github.com/hendrik-roth/statistant-skill/wiki/interactions) in the wiki.<br>
+After you have put your file in the "source_files folder", you can ask Mycroft available statistical calculations. It is important that the file has it's column name in the first row, otherwise you'll get not the output you want. Empty rows/cells after the "header" are allowed and should not lead to bugs. If you'd like to know what you will be able to ask, read the [interactions with Mycroft](https://github.com/hendrik-roth/statistant-skill/wiki/interactions) in the wiki.<br>
 If you'd like to know which functions are recent available, read the wiki page for [recent features](https://github.com/hendrik-roth/statistant-skill/wiki/recent-features)
 
 
