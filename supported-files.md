@@ -1,4 +1,4 @@
-Here are all supported types (not final) listed: <br>
+Here are all actual supported types listed: <br>
 
 - .xlsx
 - .csv
@@ -6,3 +6,6 @@ Here are all supported types (not final) listed: <br>
 - .txt
 - .json
 - .h5
+
+<br>
+If you wish another supported type, please create an issue.
